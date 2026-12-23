@@ -1,0 +1,9 @@
+[project]
+name="gesi-spin-qubit"
+version="0.2.0"
+description="Phenomenological two-level hole-spin dynamics"
+requires-python=">=3.10"
+dependencies=["numpy>=1.24","scipy>=1.11"]
+
+[tool.setuptools.packages.find]
+where=["src"]
